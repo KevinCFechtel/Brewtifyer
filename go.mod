@@ -13,8 +13,8 @@ tool github.com/nicksnyder/go-i18n/v2/goi18n
 require (
 	fyne.io/systray v1.12.2
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
-	golang.org/x/sys v0.50.0
-	golang.org/x/text v0.44.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/text v0.45.0
 )
 
 require (
